@@ -17,4 +17,4 @@ Each of these containers is built on another container layer.
 
 By creating these underlying layers the actual code deployment and container build for each of the dmrlink containers above is simplified.
 
-The python software for each of the servers 
+The python software for each of the servers is held in github repositories. There is a small amount of code fixing and localisation to meet the needs of the wicen deployment. 
